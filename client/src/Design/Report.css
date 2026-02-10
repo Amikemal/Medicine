@@ -1,0 +1,42 @@
+.mainm{
+    width: 40%;
+    padding: 10px;
+    margin: auto;
+    border: 1px solid black;
+}
+.mainn{
+    width:40%;
+    border: 1px solid black;
+}
+.na{
+    background-color: #2196F3;
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+    border: 0px solid black;
+    font-family: 'Times New Roman', Times, serif;
+    width: 100px;
+}
+.zav{
+    font-size: 20px;
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid black;
+    font-family: 'Times New Roman', Times, serif;
+    width: 300px;
+}
+.zzar{
+    background-color: #2196F3;
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid black;
+    font-family: 'Times New Roman', Times, serif;
+    width: 100px;
+    margin-bottom: 5px;
+}

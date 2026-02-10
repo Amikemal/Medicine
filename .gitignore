@@ -1,0 +1,20 @@
+# Ignore Windows user profile and system folders that may accidentally be added
+AppData/
+AppData/**
+
+# Ignore VS Code extensions and local settings
+.vscode/extensions/
+.vscode/*
+!.vscode/extensions.json
+
+# Node and build outputs
+node_modules/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.jtx

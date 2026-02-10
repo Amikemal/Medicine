@@ -1,0 +1,36 @@
+.same{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #d0d7df;
+    border-radius: 8px;
+    padding: 30px;
+    background: #fafafa;
+    text-align: left;
+}
+.error{
+    color: red;
+}
+.mm{
+    width: 80px;
+    height: 25px;
+    background-color: rgb(180, 180, 180);
+    border: 1;
+}
+.youm{
+    width: 80px;
+    height: 25px;
+    background-color:blue;
+    color: white;
+    text-decoration: none;
+    margin: 4px;
+    margin-bottom: 5px;
+    border: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+.you{
+    width: 400px;
+    height: 30px;
+    margin: 6px;
+}
+

@@ -1,0 +1,32 @@
+
+/* Design/Footer.css */
+
+.footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #0004ff;
+  color: wheat;
+  width: 96%;
+}
+
+.footer a {
+  color: #add8e6; /* Light blue links */
+  text-decoration: none;
+  background-color: transparent !important;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+.footer a:visited {
+  color: #add8e6;
+  background-color: transparent !important;
+}
+
+/* Optional: prevent link highlighting when selected */
+.footer ::selection {
+  background: none;
+  color: inherit;
+}
